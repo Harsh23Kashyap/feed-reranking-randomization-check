@@ -1,0 +1,6 @@
+# Citation identifiers only: publication year, arXiv id, DOI prefix
+2025
+2411.14652
+10.5061
+# License version (CC BY 4.0)
+4.0

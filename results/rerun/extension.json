@@ -1,0 +1,89 @@
+{
+ "draws": 100000,
+ "seeds": {
+  "R": 20261202,
+  "I": 20261203
+ },
+ "band": 0.0020676073128135333,
+ "arms": {
+  "R": {
+   "n_participants": 622,
+   "randomization": {
+    "observed": 2.1090951177411057,
+    "draws": 100000,
+    "seed": 20261202,
+    "n_extreme": 3433,
+    "p_value": 0.034339656603433966,
+    "null_sd": 0.9972884012721024
+   },
+   "classification": "below",
+   "observed_matches_ols": true,
+   "coef_gap": 4.440892098500626e-16,
+   "classical_p": 0.03489402847397346,
+   "hc3_p": 0.03446916509059525,
+   "exposure": {
+    "treatment_days_T_minus_C": -0.0985879360322036,
+    "baseline_days_T_minus_C": -0.002335107352964258,
+    "shift": -0.09625282867923934
+   },
+   "infeed": {
+    "estimate": 3.239910664009745,
+    "conf_low": 1.2119587114076338,
+    "conf_high": 5.267862616611856,
+    "std_error": 1.0346883762142252,
+    "p_value": 0.0017403946306458102
+   },
+   "seconds": 24.83
+  },
+  "I": {
+   "n_participants": 468,
+   "randomization": {
+    "observed": -2.4781620086760285,
+    "draws": 100000,
+    "seed": 20261203,
+    "n_extreme": 3508,
+    "p_value": 0.035089649103508966,
+    "null_sd": 1.1810976117288048
+   },
+   "classification": "below",
+   "observed_matches_ols": true,
+   "coef_gap": 2.708944180085382e-14,
+   "classical_p": 0.03579016421492749,
+   "hc3_p": 0.03849067175100615,
+   "exposure": {
+    "treatment_days_T_minus_C": 0.0357957732499737,
+    "baseline_days_T_minus_C": -0.001885032313638818,
+    "shift": 0.037680805563612516
+   },
+   "infeed": {
+    "estimate": -2.557521704672476,
+    "conf_low": -4.529150596217189,
+    "conf_high": -0.5858928131277632,
+    "std_error": 1.0059515925275515,
+    "p_value": 0.011009711360287206
+   },
+   "seconds": 21.15
+  }
+ },
+ "dose_symmetry": {
+  "per_point": {
+   "R": {
+    "estimate": -0.33660420254314644,
+    "std_error": 0.107496931821329
+   },
+   "I": {
+    "estimate": -0.6787332877888936,
+    "std_error": 0.266966583511414
+   }
+  },
+  "difference": -0.3421290852457472,
+  "std_error": 0.2877963638803594,
+  "ci95": [
+   -0.9062099584512515,
+   0.22195178795975717
+  ],
+  "note": "exposure shift treated as fixed; descriptive only, underpowered by design"
+ },
+ "mechanism_check_passed": true,
+ "primary_verdict": "supported"
+}

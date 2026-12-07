@@ -1,0 +1,9 @@
+{
+ "slice": "Reduced arm, post-experiment model, 622 participants",
+ "draws": 500,
+ "seed": 20261201,
+ "null_sd": 1.036918131736367,
+ "classical_se": 0.9975631097860936,
+ "hc3_se": 0.9974249887291151,
+ "seconds_per_draw": 0.0009336643218994141
+}

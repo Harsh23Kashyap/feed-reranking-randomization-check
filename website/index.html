@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Reranked feeds and affective polarization: a randomization test</title>
+  <meta name="description" content="An independent reproduction of Piccardi et al. (Science 2025) and a platform-stratified randomization test of its two post-experiment effects.">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent study of Piccardi et al., Science 2025</p>
+  </header>
+  <main id="main">
+    <section class="first" aria-labelledby="q">
+      <div class="lead">
+        <h1 id="q">Does reranking partisan animosity in a social feed change how warmly people feel about the other party?</h1>
+        <p class="paper-said"><span class="who">What the paper showed.</span> In two field experiments on X, a browser extension reranked each participant's feed. Pushing posts with antidemocratic attitudes and partisan animosity down made people warmer toward the other party; pushing them up made people colder. The effect on the post-experiment feeling thermometer was 2.11 degrees in the Reduced arm (622 participants) and -2.48 degrees in the Increased arm (468 participants).</p>
+        <h2 class="finding-head">Our randomization test of those two effects</h2>
+        <p class="finding">Both effects keep p below 0.05 when the p-value comes from the random assignment alone: <strong class="fig">0.0343</strong> in the Reduced arm (3,433 of 100,000 shuffles at least as extreme, 622 participants) and <strong class="fig">0.0351</strong> in the Increased arm (3,508 of 100,000, 468 participants).</p>
+        <p class="control">Control, the paper's own OLS p-values refit on the same data: 0.0349 and 0.0358. The two methods agree within 0.001 in both arms.</p>
+        <p class="action"><a class="button-link" href="#app-panel">Inspect an arm and export its evidence</a></p>
+      </div>
+
+      <section class="panel" id="app-panel" aria-labelledby="app-title">
+        <h2 id="app-title">Application: inspect one arm of the randomization test</h2>
+        <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+        <div id="error" hidden>
+          <p>The saved results could not be loaded. Check the connection and try again.</p>
+          <button id="retry" type="button">Retry</button>
+        </div>
+        <div id="app" hidden></div>
+      </section>
+    </section>
+
+    <div class="halves">
+      <section class="half" aria-labelledby="paper-title">
+        <h2 id="paper-title">The paper</h2>
+        <h3>What the paper set out to do</h3>
+        <p>Piccardi and colleagues asked whether the content a feed ranks highly causes affective polarization, the dislike of the other party, rather than only reflecting it. They tested this on real feeds in the months before a U.S. presidential election, without the platform's cooperation.</p>
+        <h3>The paper's method in plain terms</h3>
+        <ul>
+          <li>Participants installed a browser extension that intercepted the X "For you" feed and sent it to a server that reranked it.</li>
+          <li>A language model scored each political post for antidemocratic attitudes and partisan animosity (AAPA).</li>
+          <li>Two separate experiments, each with its own control group: Reduced exposure moved AAPA posts down; Increased exposure moved them up.</li>
+          <li>Days 1 to 3 had no reranking; days 4 to 10 had it.</li>
+          <li>The outcome was a feeling thermometer toward the other party, asked before and after the experiment and inside the feed.</li>
+        </ul>
+        <h3>Our reproduction of the paper's models: how close it came</h3>
+        <p>We refit the paper's R models in Python from the public Dryad data. All 4 of 4 published treatment coefficients and interval bounds (Tables S19 and S20) came within 0.01. The counts matched exactly: 622 and 468 participants, 6,116 and 4,778 in-feed responses.</p>
+        <p>The in-feed mixed-model coefficients refit inside our run were 3.240 [1.212, 5.268] for Reduced and -2.558 [-4.529, -0.586] for Increased.</p>
+        <p class="note">The original R fits are not in the data release, so this is a refit, not a replay of the authors' numbers.</p>
+      </section>
+
+      <section class="half" aria-labelledby="study-title">
+        <h2 id="study-title">Our study</h2>
+        <h3>The extension: a platform-stratified randomization test</h3>
+        <p>The paper's p-values for the two post-experiment effects come from OLS standard errors. We asked whether those effects hold up when the p-value uses only the random assignment. The test shuffles condition labels within recruitment platform, refits the same OLS model each time, and counts how often the shuffled coefficient is at least as large as the observed one. The rule for the verdict was sealed before the run.</p>
+        <h3>Result of the randomization test, by arm</h3>
+        <ul>
+          <li>Reduced arm, 622 participants: p = 0.0343, from 3,433 of 100,000 draws.</li>
+          <li>Increased arm, 468 participants: p = 0.0351, from 3,508 of 100,000 draws.</li>
+          <li>Both values fall outside the inconclusive band of 0.0479 to 0.0521 (0.05 plus or minus 3 Monte Carlo standard errors), so the sealed verdict is "supported".</li>
+          <li>HC3 robust p-values, as a second control: 0.0345 and 0.0385.</li>
+        </ul>
+        <h3>Checks on our test</h3>
+        <ul>
+          <li>A validator with its own permutation code passed 37 of 37 checks and rejected 11 of 11 planted corruptions; its p-values were 0.0346 and 0.0353.</li>
+          <li>A clean rerun matched the first run in 96 of 96 compared fields.</li>
+          <li>The share of AAPA posts moved in the intended direction: -0.0963 in Reduced and +0.0377 in Increased (days 4 to 10 against days 1 to 3).</li>
+        </ul>
+        <h3>Limits of our test</h3>
+        <p>The test covers the 2 post-experiment coefficients on the paper's main analysis population only. With this many participants a randomization test was expected to land near the OLS p-value, so the result confirms the paper's inference rather than adding a new effect estimate. A cross-check in R was not run.</p>
+      </section>
+    </div>
+
+    <section class="more" aria-labelledby="more-title">
+      <h2 id="more-title">Methods, evidence and sources</h2>
+      <details>
+        <summary>Methods of our randomization test</summary>
+        <p>Model: post-experiment thermometer on condition, the pre-survey thermometer and platform, as in the paper. Condition was permuted within platform with 100,000 draws per arm and a fixed seed per arm. The inside-the-loop coefficient matched statsmodels OLS to 4.4e-16 (Reduced) and 2.7e-14 (Increased).</p>
+      </details>
+      <details>
+        <summary>Evidence files</summary>
+        <ul>
+          <li>results/extension/extension.json: the run output (claims C1 to C7, C11 to C13)</li>
+          <li>results/extension-validation.json: the separate validator (claim C8)</li>
+          <li>results/rerun.json: the clean rerun (claim C9)</li>
+          <li>results/baseline/polarization.json: the refit of the paper's models (claim C10)</li>
+        </ul>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <ul>
+          <li>Paper: Piccardi et al., "Reranking partisan animosity in algorithmic social media feeds alters affective polarization", Science 2025, <a href="https://arxiv.org/abs/2411.14652">arXiv 2411.14652</a>.</li>
+          <li>Data and R code: <a href="https://doi.org/10.5061/dryad.hmgqnk9tj">Dryad doi:10.5061/dryad.hmgqnk9tj</a>, released under CC0.</li>
+          <li>Interface review used the Unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Reranking partisan animosity in algorithmic social media feeds alters affective polarization" (Piccardi et al., Science 2025); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

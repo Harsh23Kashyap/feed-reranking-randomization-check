@@ -1,0 +1,81 @@
+{
+ "paper": {
+  "title": "Reranking partisan animosity in algorithmic social media feeds alters affective polarization",
+  "version": "arXiv 2411.14652v2",
+  "url": "https://arxiv.org/abs/2411.14652v2",
+  "pdf_sha256": "14d1ddd3bb8377e20456d4ac6a0109f69c83f76d1475e10128c1ddc23a31b376"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "Introduction",
+  "Exposure to Antidemocratic Attitudes and Partisan Animosity (AAPA definition, Experimental Design, Feed Reranking)",
+  "Results (participants, manipulation checks, Affective Polarization)",
+  "Emotions",
+  "Engagement",
+  "Discussion",
+  "Limitations and future directions",
+  "Materials and Methods Summary",
+  "SI Methods: Analyses",
+  "SI Ethical Considerations",
+  "SI Affective Polarization: Regression Tables (Tables S19 to S22)"
+ ],
+ "pages_total": 92,
+ "pages_read": 21,
+ "pages_skimmed": 71,
+ "pages_read_list": "1-17, 34-35, 61-62",
+ "figures_total": 15,
+ "figures_inspected": [
+  "Figure 2 main_affective_polarization.pdf (rendered as image)",
+  "Figure 1 main_diagram.pdf (caption only)",
+  "Figure 3 main_emotions.pdf (caption only)",
+  "Table S19 polarization_infeed.tex",
+  "Table S20 polarization_prepost.tex"
+ ],
+ "code": {
+  "repo": "https://doi.org/10.5061/dryad.hmgqnk9tj",
+  "commit": "Dryad version 8 (API version id 411443); per-file sha256 in private/data/dryad-hmgqnk9tj/manifest.txt",
+  "license": "CC0-1.0",
+  "files_read": [
+   {
+    "path": "03_polarizaton_main.R",
+    "lines": 244
+   },
+   {
+    "path": "_utils.R",
+    "lines": 55
+   },
+   {
+    "path": "_constants.R",
+    "lines": 45
+   },
+   {
+    "path": "README.md",
+    "lines": 120
+   },
+   {
+    "path": "requirements.md",
+    "lines": 24
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "01_attrition.R, 02_balance.R, 04 to 10 R scripts",
+   "reason": "not on the reproduced code path (Figure 2, Tables S19 and S20)"
+  },
+  {
+   "path": "README.md lines 121 to 209",
+   "reason": "describes CSV files not used by the primary analysis"
+  },
+  {
+   "path": "SI pages 18 to 33, 36 to 60, 63 to 92",
+   "reason": "skimmed: references, recruitment, classifier, scoring, engagement, HTE, PATE and other supplementary results not reproduced"
+  }
+ ],
+ "open_questions": [
+  "The released political_infeed.csv baseline column is already imputed from the pre-survey for participants without baseline in-feed answers; the imputation model itself is not reproducible from the release.",
+  "Do statsmodels MixedLM (REML) Wald intervals match lme4 Wald intervals to two decimals on 6,116 and 4,778 responses?",
+  "Which page holds Table S19 and S20 in the PDF was taken from pdftotext page markers (page 61); a second copy appears near page 85, cause not checked."
+ ]
+}

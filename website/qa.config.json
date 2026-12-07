@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study126-prefs"],
+  "colorSchemes": ["dark"],
+  "steps": [
+    {"name": "saved example opens on Reduced", "actions": [], "expect": [{"text": ["#result", "Reduced exposure: randomization p 0.0343"]}]},
+    {"name": "choose the Increased arm", "actions": [{"click": "[data-arm=I]"}], "expect": [{"text": ["#result", "Increased exposure: randomization p 0.0351"]}, {"text": ["#evidence", "3,508 of 100,000"]}]},
+    {"name": "compare both arms", "actions": [{"click": "#compare"}], "expect": [{"count": ["#ruler .row-label", 2]}]},
+    {"name": "open methods", "actions": [{"click": ".more summary"}], "expect": [{"visible": ".more details p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "[data-arm=I]"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

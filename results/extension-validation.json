@@ -1,0 +1,368 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/extension.json": "6e35ee0abeba73cd4eb2ff1db622256da4908b2f021f6dc0115d6ce47b7e482d",
+  "private/data/dryad-hmgqnk9tj/political_infeed.csv": "0cf9479464c87a166b16e7273a2baba702185e64f400bb0be1f011e56166918f",
+  "private/data/dryad-hmgqnk9tj/pre.csv": "de601865ced1d06a1b002f5363ae4c1b952d7f07d054dacb3369d2ab300f620e",
+  "private/data/dryad-hmgqnk9tj/post.csv": "f2180caf3a36ae0919ab4fe2afc8de7cd5247dd0229b88bddf38d11b2af7b53d",
+  "private/data/dryad-hmgqnk9tj/daily_stats.csv": "228ebfd850a41939b74440f3afbc311ce4c55cffc5de8c8bc1b3a5b0d747bdfb"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sha256 political_infeed.csv",
+   "ok": true,
+   "detail": "0cf9479464c87a166b16e7273a2baba702185e64f400bb0be1f011e56166918f"
+  },
+  {
+   "name": "sha256 pre.csv",
+   "ok": true,
+   "detail": "de601865ced1d06a1b002f5363ae4c1b952d7f07d054dacb3369d2ab300f620e"
+  },
+  {
+   "name": "sha256 post.csv",
+   "ok": true,
+   "detail": "f2180caf3a36ae0919ab4fe2afc8de7cd5247dd0229b88bddf38d11b2af7b53d"
+  },
+  {
+   "name": "sha256 daily_stats.csv",
+   "ok": true,
+   "detail": "228ebfd850a41939b74440f3afbc311ce4c55cffc5de8c8bc1b3a5b0d747bdfb"
+  },
+  {
+   "name": "split arms_disjoint",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split unique_ids",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split feed_ids_equal_cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "draws and seeds as registered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "band equals 3 MC standard errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "arm keys",
+   "ok": true,
+   "detail": "['R', 'I']"
+  },
+  {
+   "name": "R n_participants == protocol cohort",
+   "ok": true,
+   "detail": "claimed 622, recomputed 622"
+  },
+  {
+   "name": "R observed coef equals recomputed OLS",
+   "ok": true,
+   "detail": "2.1090951177411057 vs 2.1090951177411053"
+  },
+  {
+   "name": "R p identity (1+n_extreme)/(1+draws)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R draws and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R classical p",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R HC3 p",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R exposure shift",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R classification consistent with its p",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R randomization p within 0.0021 of independent recompute",
+   "ok": true,
+   "detail": "claimed 0.034339656603433966, recomputed 0.03464965350346497"
+  },
+  {
+   "name": "R classification equals independent classification",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "R in-feed estimate within 1e-3",
+   "ok": true,
+   "detail": "3.239910664009745 vs 3.239910664009745"
+  },
+  {
+   "name": "R in-feed SE within 1e-3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I n_participants == protocol cohort",
+   "ok": true,
+   "detail": "claimed 468, recomputed 468"
+  },
+  {
+   "name": "I observed coef equals recomputed OLS",
+   "ok": true,
+   "detail": "-2.4781620086760285 vs -2.4781620086760014"
+  },
+  {
+   "name": "I p identity (1+n_extreme)/(1+draws)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I draws and seed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I classical p",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I HC3 p",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I exposure shift",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I classification consistent with its p",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I randomization p within 0.0021 of independent recompute",
+   "ok": true,
+   "detail": "claimed 0.035089649103508966, recomputed 0.03527964720352796"
+  },
+  {
+   "name": "I classification equals independent classification",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "I in-feed estimate within 1e-3",
+   "ok": true,
+   "detail": "-2.557521704672476 vs -2.557521704672476"
+  },
+  {
+   "name": "I in-feed SE within 1e-3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "dose symmetry difference",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism flag",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verdict follows protocol rule",
+   "ok": true,
+   "detail": "claimed supported, rule supported"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: arm records swapped in order",
+   "rejected": true,
+   "failed_checks": [
+    "arm keys"
+   ]
+  },
+  {
+   "name": "reorder: arm records swapped between keys",
+   "rejected": true,
+   "failed_checks": [
+    "R n_participants == protocol cohort",
+    "R observed coef equals recomputed OLS",
+    "R draws and seed",
+    "R classical p"
+   ]
+  },
+  {
+   "name": "score change: Reduced p set to 0.0499",
+   "rejected": true,
+   "failed_checks": [
+    "R p identity (1+n_extreme)/(1+draws)",
+    "R classification consistent with its p",
+    "R randomization p within 0.0021 of independent recompute"
+   ]
+  },
+  {
+   "name": "score change: Increased n_extreme +300 with matching p",
+   "rejected": true,
+   "failed_checks": [
+    "I randomization p within 0.0021 of independent recompute"
+   ]
+  },
+  {
+   "name": "score change: Reduced in-feed estimate +0.05",
+   "rejected": true,
+   "failed_checks": [
+    "R in-feed estimate within 1e-3"
+   ]
+  },
+  {
+   "name": "membership change: one Reduced participant dropped from post.csv",
+   "rejected": true,
+   "failed_checks": [
+    "R n_participants == protocol cohort",
+    "R observed coef equals recomputed OLS",
+    "R classical p",
+    "R HC3 p"
+   ]
+  },
+  {
+   "name": "membership change: one outside Increased participant added",
+   "rejected": true,
+   "failed_checks": [
+    "I n_participants == protocol cohort",
+    "I observed coef equals recomputed OLS",
+    "I classical p",
+    "I HC3 p"
+   ]
+  },
+  {
+   "name": "label flip: one Reduced condition label flipped",
+   "rejected": true,
+   "failed_checks": [
+    "R observed coef equals recomputed OLS",
+    "R classical p",
+    "R HC3 p"
+   ]
+  },
+  {
+   "name": "label flip: verdict changed",
+   "rejected": true,
+   "failed_checks": [
+    "verdict follows protocol rule"
+   ]
+  },
+  {
+   "name": "label flip: Increased classification changed",
+   "rejected": true,
+   "failed_checks": [
+    "I classification consistent with its p",
+    "I classification equals independent classification",
+    "verdict follows protocol rule"
+   ]
+  },
+  {
+   "name": "hash: post.csv sha256 mismatch",
+   "rejected": true,
+   "failed_checks": [
+    "sha256 post.csv"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "R": 0.03464965350346497,
+   "I": 0.03527964720352796
+  },
+  "n_extreme": {
+   "R": 3464,
+   "I": 3527
+  },
+  "null_sd": {
+   "R": 1.002484928614222,
+   "I": 1.1822990137611384
+  },
+  "classification": {
+   "R": "below",
+   "I": "below"
+  },
+  "counts": {
+   "R": {
+    "participants": 622,
+    "feed_responses": 6116,
+    "treated_by_platform": {
+     "bovitz": 211,
+     "cloudresearch": 109
+    }
+   },
+   "I": {
+    "participants": 468,
+    "feed_responses": 4778,
+    "treated_by_platform": {
+     "bovitz": 137,
+     "cloudresearch": 101
+    }
+   }
+  },
+  "ols": {
+   "R": {
+    "coef": 2.1090951177411053,
+    "classical_p": 0.03489402847397346,
+    "hc3_p": 0.03446916509059525
+   },
+   "I": {
+    "coef": -2.4781620086760014,
+    "classical_p": 0.03579016421492749,
+    "hc3_p": 0.03849067175100615
+   }
+  },
+  "exposure": {
+   "R": {
+    "treatment_days_T_minus_C": -0.09858793603220359,
+    "baseline_days_T_minus_C": -0.0023351073529642627,
+    "shift": -0.09625282867923933
+   },
+   "I": {
+    "treatment_days_T_minus_C": 0.03579577324997369,
+    "baseline_days_T_minus_C": -0.0018850323136388365,
+    "shift": 0.03768080556361253
+   }
+  },
+  "infeed": {
+   "R": {
+    "estimate": 3.239910664009745,
+    "std_error": 1.0346883762142252,
+    "conf_low": 1.2119586954114072,
+    "conf_high": 5.267862632608082
+   },
+   "I": {
+    "estimate": -2.557521704672476,
+    "std_error": 1.0059515925275515,
+    "conf_low": -4.529150611769146,
+    "conf_high": -0.5858927975758059
+   }
+  }
+ },
+ "note": "own permutation code (argsort of uniform keys within platform), so draws differ from the producer's; p compared under the protocol tolerance 0.0021"
+}

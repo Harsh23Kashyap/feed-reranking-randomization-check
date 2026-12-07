@@ -1,0 +1,56 @@
+{
+ "rows": [
+  {
+   "experiment": "R",
+   "measure": "pre-post",
+   "n_participants": 622,
+   "n_rows": 622,
+   "estimate": 2.1090951177411053,
+   "conf_low": 0.15007069496587855,
+   "conf_high": 4.0681195405163315,
+   "std_error": 0.9975631097860936,
+   "p_value": 0.03489402847397346
+  },
+  {
+   "experiment": "R",
+   "measure": "in-feed",
+   "n_participants": 622,
+   "n_rows": 6116,
+   "converged": true,
+   "estimate": 3.239910664009745,
+   "conf_low": 1.2119587114076338,
+   "conf_high": 5.267862616611856,
+   "std_error": 1.0346883762142252,
+   "p_value": 0.0017403946306458102
+  },
+  {
+   "experiment": "I",
+   "measure": "pre-post",
+   "n_participants": 468,
+   "n_rows": 468,
+   "estimate": -2.4781620086760014,
+   "conf_low": -4.7911315352721875,
+   "conf_high": -0.1651924820798154,
+   "std_error": 1.1770299544371299,
+   "p_value": 0.03579016421492749
+  },
+  {
+   "experiment": "I",
+   "measure": "in-feed",
+   "n_participants": 468,
+   "n_rows": 4778,
+   "converged": true,
+   "estimate": -2.557521704672476,
+   "conf_low": -4.529150596217189,
+   "conf_high": -0.5858928131277632,
+   "std_error": 1.0059515925275515,
+   "p_value": 0.011009711360287206
+  }
+ ],
+ "seconds": 2.54,
+ "inputs_sha256": {
+  "political_infeed.csv": "0cf9479464c87a166b16e7273a2baba702185e64f400bb0be1f011e56166918f",
+  "pre.csv": "de601865ced1d06a1b002f5363ae4c1b952d7f07d054dacb3369d2ab300f620e",
+  "post.csv": "f2180caf3a36ae0919ab4fe2afc8de7cd5247dd0229b88bddf38d11b2af7b53d"
+ }
+}

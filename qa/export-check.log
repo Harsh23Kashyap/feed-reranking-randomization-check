@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/evidence-card-I.json"
+exit 0
+ACCEPT evidence card for Increased exposure: randomization p 0.0351, data 01c212fdc51b
+

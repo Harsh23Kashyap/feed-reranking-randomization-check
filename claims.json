@@ -1,0 +1,229 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Reduced arm (n = 622 participants): randomization p = 0.0343, from 3,433 of 100,000 draws at least as extreme as the observed coefficient of 2.11 degrees.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/arms/R/randomization/p_value",
+    "results/extension/extension.json#/arms/R/randomization/n_extreme",
+    "results/extension/extension.json#/arms/R/n_participants",
+    "results/extension/extension.json#/arms/R/randomization/observed"
+   ],
+   "display_values": [
+    "622",
+    "0.0343",
+    "3,433",
+    "100,000",
+    "2.11"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Increased arm (n = 468 participants): randomization p = 0.0351, from 3,508 of 100,000 draws at least as extreme as the observed coefficient of -2.48 degrees.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/arms/I/randomization/p_value",
+    "results/extension/extension.json#/arms/I/randomization/n_extreme",
+    "results/extension/extension.json#/arms/I/n_participants",
+    "results/extension/extension.json#/arms/I/randomization/observed"
+   ],
+   "display_values": [
+    "468",
+    "0.0351",
+    "3,508",
+    "100,000",
+    "-2.48"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Both values fall outside the inconclusive band of 0.0479 to 0.0521 (0.05 plus or minus 3 Monte Carlo standard errors); under the rule fixed before the run, the verdict is \"supported\".",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/band",
+    "results/extension/extension.json#/primary_verdict",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "0.0479",
+    "0.0521",
+    "0.05",
+    "3"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Control: classical OLS p is 0.0349 (Reduced) and 0.0358 (Increased); HC3 p is 0.0345 and 0.0385.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/arms/R/classical_p",
+    "results/extension/extension.json#/arms/I/classical_p",
+    "results/extension/extension.json#/arms/R/hc3_p",
+    "results/extension/extension.json#/arms/I/hc3_p"
+   ],
+   "display_values": [
+    "0.0349",
+    "0.0358",
+    "0.0345",
+    "0.0385"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "The randomization and classical p-values are within 0.001 of each other in both arms.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/arms/R/classical_p",
+    "results/extension/extension.json#/arms/I/classical_p"
+   ],
+   "display_values": [
+    "0.001"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Inside the permutation code, the observed coefficient equals the statsmodels OLS coefficient, with gaps of 4.4e-16 (Reduced) and 2.7e-14 (Increased).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/arms/R/coef_gap",
+    "results/extension/extension.json#/arms/I/coef_gap"
+   ],
+   "display_values": [
+    "4.4e-16",
+    "2.7e-14"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The treatment-minus-control share of AAPA posts moved by -0.0963 in Reduced and +0.0377 in Increased (days 4 to 10 against days 1 to 3).",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/arms/R/exposure/shift",
+    "results/extension/extension.json#/arms/I/exposure/shift"
+   ],
+   "display_values": [
+    "-0.0963",
+    "+0.0377",
+    "4",
+    "10",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "A validator with its own permutation code passed 37 of 37 checks and rejected 11 of 11 planted corruptions; its recomputed p-values were 0.0346 (3,464 of 100,000) and 0.0353 (3,527 of 100,000), within the protocol tolerance of 0.0021.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-validation.json#/checks",
+    "results/extension-validation.json#/corruption_tests",
+    "results/extension-validation.json#/recomputed/primary_endpoint",
+    "results/extension-validation.json#/recomputed/n_extreme"
+   ],
+   "display_values": [
+    "37",
+    "11",
+    "0.0346",
+    "3,464",
+    "100,000",
+    "0.0353",
+    "3,527",
+    "0.0021"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Clean rerun: 96 of 96 compared fields matched the first run exactly (timings excluded).",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/compared",
+    "results/rerun.json#/matched",
+    "results/rerun.json#/differences"
+   ],
+   "display_values": [
+    "96"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Baseline refit: 4 of 4 published coefficients and interval bounds (Tables S19 and S20) were within 0.01; counts matched exactly: 622 and 468 participants, 6,116 and 4,778 in-feed responses.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/polarization.json#/rows",
+    "BASELINE_FIDELITY.md"
+   ],
+   "display_values": [
+    "4",
+    "0.01",
+    "S19",
+    "S20",
+    "622",
+    "468",
+    "6,116",
+    "4,778"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "In-feed mixed-model coefficients refit inside the run: 3.240 [1.212, 5.268] (Reduced) and -2.558 [-4.529, -0.586] (Increased), equal to the baseline to 3 decimals.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/arms/R/infeed",
+    "results/extension/extension.json#/arms/I/infeed",
+    "results/rerun.json#/infeed_vs_baseline_gap"
+   ],
+   "display_values": [
+    "3.240",
+    "1.212",
+    "5.268",
+    "-2.558",
+    "-4.529",
+    "-0.586",
+    "3"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Dose-normalized symmetry, Increased minus Reduced: -0.342 degrees per percentage point, 95% interval [-0.906, 0.222]; the registered minimum detectable difference was 1.06, so this is descriptive only.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/extension.json#/dose_symmetry/difference",
+    "results/extension/extension.json#/dose_symmetry/ci95",
+    "PROTOCOL.md"
+   ],
+   "display_values": [
+    "-0.342",
+    "95",
+    "-0.906",
+    "0.222",
+    "1.06"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "The development estimate of the Reduced null spread (SD 1.037 on 500 draws) came out about 4% high: the SD was 0.997 on 100,000 draws.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/dev/discrimination.json",
+    "results/extension/extension.json#/arms/R/randomization/null_sd"
+   ],
+   "display_values": [
+    "1.037",
+    "500",
+    "4%",
+    "0.997",
+    "100,000"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Cross-check of the refit in R with lme4 and lmerTest is not run (R not installed).",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md"
+   ],
+   "display_values": []
+  }
+ ]
+}
