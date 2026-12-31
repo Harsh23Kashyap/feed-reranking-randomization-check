@@ -1,5 +1,7 @@
 # Randomization check of the feed-reranking polarization effects
 
+[Study website](https://harsh23kashyap.github.io/feed-reranking-randomization-check/)
+
 This project checks one result of Piccardi et al., "Reranking partisan animosity in algorithmic social media feeds alters affective polarization" (Science 2025, arXiv 2411.14652v2), using the authors' public data and R code (Dryad doi:10.5061/dryad.hmgqnk9tj, CC0).
 
 ## Question
