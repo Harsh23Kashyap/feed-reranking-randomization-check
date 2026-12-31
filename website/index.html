@@ -29,13 +29,13 @@
 <details class="study-question"><summary>Read the full question</summary><p>Does reranking partisan animosity in a social feed change how warmly people feel about the other party?</p></details>
         <p class="paper-said"><span class="who">What the paper showed.</span> In two field experiments on X, a browser extension reranked each participant's feed. Pushing posts with antidemocratic attitudes and partisan animosity down made people warmer toward the other party; pushing them up made people colder. The effect on the post-experiment feeling thermometer was 2.11 degrees in the Reduced arm (622 participants) and -2.48 degrees in the Increased arm (468 participants).</p>
         <h2 class="finding-head">Our randomization test of those two effects</h2>
-        <p class="finding">Both effects keep p below 0.05 when the p-value comes from the random assignment alone: <strong class="fig">0.0343</strong> in the Reduced arm (3,433 of 100,000 shuffles at least as extreme, 622 participants) and <strong class="fig">0.0351</strong> in the Increased arm (3,508 of 100,000, 468 participants).</p>
+        <p class="finding">Both randomization p-values were below 0.05: <strong class="fig">0.0343</strong> in the Reduced arm (3,433 of 100,000 shuffles at least as extreme, 622 participants) and <strong class="fig">0.0351</strong> in the Increased arm (3,508 of 100,000, 468 participants).</p>
         <p class="control">Control, the paper's own OLS p-values refit on the same data: 0.0349 and 0.0358. The two methods agree within 0.001 in both arms.</p>
         <p class="action"><a class="button-link" href="#app-panel">Inspect an arm and export its evidence</a></p>
       </div>
 
       <section class="panel" id="app-panel" aria-labelledby="app-title">
-        <h2 id="app-title">Application: inspect one arm of the randomization test</h2>
+        <h2 id="app-title">Compare the two exposure groups</h2>
         <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
         <div id="error" hidden>
           <p>The saved results could not be loaded. Check the connection and try again.</p>

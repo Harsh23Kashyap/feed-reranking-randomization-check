@@ -105,7 +105,7 @@ function render(data: StudyData): void {
   let shown = 3;
 
   app.innerHTML = `
-    <p class="saved">Saved example: the Reduced arm opens first. Pick an arm, compare it with the other, then export.</p>
+    <p class="saved">Choose an exposure group to see how its result changes across statistical tests.</p>
     <fieldset class="picker">
       <legend>Arm</legend>
       ${arms.map((a) => `<label class="seg"><input type="radio" name="arm" value="${a.key}" data-arm="${a.key}"> ${a.name}</label>`).join("")}
